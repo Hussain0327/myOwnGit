@@ -5,7 +5,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Objects;
 
-public class GitRepository {
+public final class GitRepository {
   private static final String GIT_DIRECTORY = ".git";
 
   private final Path workTree;
@@ -59,5 +59,13 @@ public class GitRepository {
         """);
 
     return repo;
+  }
+
+  public Path getWorkTree() {
+    return workTree;
+  }
+
+  public Path getGitDir() {
+    return gitDir;
   }
 }

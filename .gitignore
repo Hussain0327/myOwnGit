@@ -1,0 +1,39 @@
+# Compiled Java files
+*.class
+out/
+bin/
+build/
+target/
+
+# External dependencies
+lib/
+*.jar
+
+# IDE configuration
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# macOS system files
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Test repositories
+test-repo/
+my-project/
+
+# Test reports
+test-results/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
